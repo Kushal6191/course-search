@@ -1,0 +1,31 @@
+query_id,segment,text,targets,level,related,rare,rare_terms
+Q01,career_switcher,become a data analyst learning sql from zero,data_analysis.sql,beginner,,False,
+Q02,career_switcher,make a website for my portfolio,web_development.frontend;web_development.fullstack,,,False,
+Q03,career_switcher,ux designer career change figma,ux_design.figma,,,False,designer
+Q04,career_switcher,pmp certification prep,project_management.pmp,,,False,
+Q05,career_switcher,entry level cybersecurity soc analyst,cybersecurity.soc,beginner,,False,level
+Q06,career_switcher,how to become a product manager,product_management.discovery;product_management.roadmaps,beginner,,False,
+Q07,career_switcher,aws cloud practitioner for beginners,cloud.aws,beginner,,False,
+Q08,career_switcher,switch careers into digital marketing seo,digital_marketing.seo,,,False,switch
+Q09,career_switcher,financial analyst valuation dcf,finance.modeling,,,False,
+Q10,career_switcher,teach computers to recognize images,machine_learning.deep,,,True,recognize image
+Q11,upskiller,advanced excel pivot tables and lookups,data_analysis.excel,advanced,,False,
+Q12,upskiller,scrum master training for my team,project_management.agile,,,False,master
+Q13,upskiller,power bi dashboards,data_analysis.dashboards,,digital_marketing.analytics,False,
+Q14,upskiller,docker and kubernetes for engineers,cloud.kubernetes,intermediate,cloud.devops,False,engineer
+Q15,upskiller,terraform infrastructure as code,cloud.devops,,,True,infrastructure code
+Q16,upskiller,marketing attribution and conversion tracking,digital_marketing.analytics,,product_management.metrics,False,
+Q17,upskiller,budget variance analysis for managers,finance.fpa,,,False,
+Q18,upskiller,putting ml models into production,machine_learning.mlops,advanced,cloud.devops,True,putting production
+Q19,upskiller,wcag compliance audit,ux_design.accessibility,,,False,audit
+Q20,upskiller,prioritize the backlog with rice and okrs,product_management.roadmaps,,,True,prioritize backlog
+Q21,student,intro to machine learning with scikit-learn,machine_learning.intro,beginner,data_analysis.statistics,False,
+Q22,student,statistics for my thesis regression,data_analysis.statistics,,machine_learning.intro,False,thesi
+Q23,student,react components and state management,web_development.react,,,False,
+Q24,student,deep learning with pytorch,machine_learning.deep,intermediate,,False,pytorch
+Q25,student,accounting 101 debits and credits,finance.accounting,beginner,,True,101 debit credit
+Q26,student,user interviews and usability testing,ux_design.research,,product_management.discovery,False,
+Q27,student,chatbot language models,machine_learning.nlp,,,False,chatbot
+Q28,student,ctf hacking practice,cybersecurity.pentest,,,True,ctf practice
+Q29,student,investing in index funds as a student,finance.investing,,,False,
+Q30,student,rest api backend with node,web_development.backend,,,True,backend node

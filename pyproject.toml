@@ -1,0 +1,7 @@
+[project]
+name = "course-search"
+version = "1.0.0"
+description = "Search and ranking for a learning marketplace: BM25 vs LSA vs hybrid on 30 labelled queries"
+requires-python = ">=3.11"
+authors = [{ name = "Kushal Swaraj Ankush" }]
+license = { text = "MIT" }

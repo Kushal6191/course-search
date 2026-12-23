@@ -1,0 +1,7 @@
+group,challenger,baseline,queries,baseline_mean,challenger_mean,lift,ci_low,ci_high,share_at_target,p_value,wins,ties,losses
+All queries,lsa,bm25,30,0.8056,0.8149,0.0116,-0.0256,0.0502,0.0000,0.5435,14,3,13
+All queries,hybrid,bm25,30,0.8056,0.8149,0.0116,-0.0153,0.0398,0.0000,0.4176,12,6,12
+Common queries,lsa,bm25,23,0.8060,0.8004,-0.0070,-0.0468,0.0355,0.0000,0.7521,9,3,11
+Common queries,hybrid,bm25,23,0.8060,0.8028,-0.0040,-0.0325,0.0253,0.0000,0.7976,7,6,10
+Rare queries,lsa,bm25,7,0.8043,0.8628,0.0728,0.0080,0.1473,0.2172,0.1063,5,0,2
+Rare queries,hybrid,bm25,7,0.8043,0.8548,0.0628,0.0078,0.1247,0.1167,0.0907,5,0,2
