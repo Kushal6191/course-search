@@ -1,5 +1,12 @@
 # Search and ranking for a learning marketplace
 
+**Problem:** Is smarter, meaning-based search worth building for a course marketplace?  
+**What I built:** Three search methods, a graded benchmark of 30 queries and a side-by-side search app.  
+**Result:** The gain was only 1.2%, against a 10% target. My call: ship keyword search first and collect real queries.  
+**Data:** Synthetic: 200 generated courses.
+
+![Course search comparing three methods](docs/screenshot.png)
+
 Project 07 of my engineering management portfolio. The question: **does semantic retrieval put the right courses higher than keyword search for three kinds of learners, and by enough to justify building it?**
 
 The project has four parts:
