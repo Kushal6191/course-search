@@ -1,0 +1,6 @@
+# Used by the hosted demo (Streamlit Community Cloud). Local setup: see the README.
+streamlit==1.69.0
+numpy==2.3.5
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.17.1
