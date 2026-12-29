@@ -1,5 +1,7 @@
 # Search and ranking for a learning marketplace
 
+**[Try the live demo](https://kushalankush-course-search.streamlit.app/)** (free hosting: if it is asleep, press the wake button and wait about a minute)
+
 **Problem:** Is smarter, meaning-based search worth building for a course marketplace?  
 **What I built:** Three search methods, a graded benchmark of 30 queries and a side-by-side search app.  
 **Result:** The gain was only 1.2%, against a 10% target. My call: ship keyword search first and collect real queries.  
